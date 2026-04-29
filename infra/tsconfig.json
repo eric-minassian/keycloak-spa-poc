@@ -1,0 +1,15 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "outDir": "dist",
+    "rootDir": ".",
+    "types": ["node"],
+    "verbatimModuleSyntax": false,
+    "isolatedModules": false
+  },
+  "include": ["bin", "lib"],
+  "exclude": ["cdk.out", "node_modules", "dist"]
+}

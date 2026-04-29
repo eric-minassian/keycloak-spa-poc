@@ -1,0 +1,17 @@
+{
+  "name": "keycloak-spa-poc",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "typecheck": "pnpm -r run typecheck",
+    "build": "pnpm -r run build",
+    "lint": "pnpm -r run lint",
+    "dev:web": "pnpm --filter @app/web dev",
+    "dev:api": "pnpm --filter @app/api dev",
+    "cdk": "pnpm --filter @app/infra cdk"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@10.33.2"
+}

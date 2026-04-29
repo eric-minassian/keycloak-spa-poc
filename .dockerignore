@@ -1,0 +1,12 @@
+**/node_modules
+**/dist
+**/cdk.out
+**/.cdk.staging
+**/coverage
+**/.git
+**/.DS_Store
+**/.env
+**/.env.local
+**/*.log
+infra/cdk.out
+infra/cdk.context.json
